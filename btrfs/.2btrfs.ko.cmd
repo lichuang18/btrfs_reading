@@ -1,0 +1,1 @@
+cmd_/home/lch/workspace/btrfs/2btrfs.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/lch/workspace/btrfs/2btrfs.ko /home/lch/workspace/btrfs/2btrfs.o /home/lch/workspace/btrfs/2btrfs.mod.o;  true
